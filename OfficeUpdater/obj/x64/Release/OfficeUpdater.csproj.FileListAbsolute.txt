@@ -1,0 +1,8 @@
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\bin\x64\Release\OfficeUpdater.exe.config
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\bin\x64\Release\OfficeUpdater.exe
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\bin\x64\Release\OfficeUpdater.pdb
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\obj\x64\Release\OfficeUpdater.csproj.AssemblyReference.cache
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\obj\x64\Release\OfficeUpdater.csproj.SuggestedBindingRedirects.cache
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\obj\x64\Release\OfficeUpdater.csproj.CoreCompileInputs.cache
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\obj\x64\Release\OfficeUpdater.exe
+C:\Users\MyAlien\source\repos\OfficeUpdater\OfficeUpdater\obj\x64\Release\OfficeUpdater.pdb
