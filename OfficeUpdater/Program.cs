@@ -10,17 +10,8 @@ namespace OfficeUpdater
         [STAThread]
         static void Main(string[] args)
         {
-            // Vérifie si on a passé l'argument "updateoffice"
-            if (args.Length > 0 && args[0].ToLower() == "/updateoffice")
-            {
-                UpdateOffice();
-                return; // Quitte après la mise à jour
-            }
-
-            Console.WriteLine("Utilisation :");
-            Console.WriteLine("  OfficeUpdater.exe /updateoffice");
-            Console.WriteLine("Appuyez sur une touche pour quitter...");
-            Console.ReadKey();
+            // Lance la mise à jour d'Office que l'on fournisse l'argument ou non
+            UpdateOffice();
         }
 
         public static void UpdateOffice()
@@ -45,8 +36,6 @@ namespace OfficeUpdater
                 }
                 catch (Exception ex)
                 {
-                    // Ici, on ne peut pas afficher de message si tout est caché
-                    // On peut éventuellement logger dans un fichier
                     File.AppendAllText("update_log.txt", $"Erreur : {ex.Message}\n");
                 }
             }
@@ -55,7 +44,6 @@ namespace OfficeUpdater
                 File.AppendAllText("update_log.txt", "Impossible de trouver l'outil de mise à jour d'Office.\n");
             }
         }
-
 
         private static string GetOfficeUpdaterPath()
         {
